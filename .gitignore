@@ -1,0 +1,15 @@
+# LaTeX and BibTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex*
+*.toc
+/main.pdf
+/build/
+.DS_Store

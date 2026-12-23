@@ -1,0 +1,36 @@
+\chapter{Adding a middle polariser}
+\label{ch:middle}
+
+Keep the two outer axes crossed and place a third polariser between them.
+Let $\theta$ be the angle from the first axis to the middle one.
+The angle to the last axis is $90^\circ-\theta$.
+For output intensity $I_{\mathrm{out}}$, two applications of equation~\eqref{eq:malus} give
+\begin{align}
+  T(\theta) &= \frac{I_{\mathrm{out}}}{I_0} = \cos^2\theta \sin^2\theta
+             = \frac{1}{4}\sin^2(2\theta).
+  \label{eq:fraction}
+\end{align}
+Figure~\ref{fig:transmission} shows the transmitted fraction $T$ over a quarter turn.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[x=0.108cm,y=11cm]
+    \draw[thin] (0,0.28) -- (0,0) -- (90,0);
+    \foreach \a in {0,15,...,90}
+      \draw (\a,0) -- ++(0,-2pt) node[below] {$\a^\circ$};
+    \foreach \t in {0,0.125,0.25}
+      \draw (0,\t) -- ++(-2pt,0) node[left] {$\t$};
+    \draw[densely dotted] (0,0.25) -| (45,0);
+    \draw[thick,domain=0:90,samples=91] plot (\x,{0.25*sin(2*\x)^2});
+    \fill (45,0.25) circle (2pt);
+    \node[below=20pt] at (45,0) {Middle axis angle $\theta$};
+    \node[rotate=90] at (-19,0.14) {$T(\theta)$};
+  \end{tikzpicture}
+  \caption[Transmission through three polarisers.]{Transmission through three polarisers.
+    The peak occurs when the middle axis lies halfway between the two outer axes.}
+  \label{fig:transmission}
+\end{figure}
+
+At $45^\circ$ the middle polariser transmits half the intensity.
+The transmitted light is polarised along the middle axis, so the last polariser also transmits half of what it receives.
+Appendix~\ref{app:maximum} shows that no other angle in this interval transmits as much light.

@@ -1,0 +1,25 @@
+\documentclass{nus-cqt}
+\usepackage{booktabs} % Example table
+\usepackage{tikz}     % Example plot
+\input{metadata}
+
+\begin{document}
+\pagenumbering{roman}
+\maketitle
+\input{frontmatter}
+% Optional lists, in this order. Add each list below its heading.
+% \frontchapter{List of Illustrations}
+% \frontchapter{List of Symbols}
+
+\clearpage
+\pagenumbering{arabic}
+\input{chapters/introduction}
+\input{chapters/transmission}
+
+% \frontchapter{List of Publications} % Optional. Add your entries here.
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\appendix
+\input{chapters/calculation}
+\end{document}

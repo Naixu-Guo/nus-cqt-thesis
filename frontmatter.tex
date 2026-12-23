@@ -1,0 +1,46 @@
+% Check the declaration against the current NUSGS wording before submission.
+\phantomsection
+\addcontentsline{toc}{chapter}{Declaration}
+\vspace*{18pt}
+\begin{center}
+  \textbf{DECLARATION}
+\end{center}
+
+\noindent
+I hereby declare that this thesis is my original work and has been written by me in its entirety.
+I have duly acknowledged all the sources of information which have been used in the thesis.
+
+\medskip\noindent
+This thesis has not been submitted for any degree in any university previously.
+
+\ifdefempty{\AIDisclosure}{}{%
+  \medskip
+  \noindent\textbf{Use of Generative AI}\par
+  \noindent\AIDisclosure\par}
+
+\vspace{2\baselineskip}
+\begin{flushright}
+  \Candidate\\
+  \DeclarationDate
+\end{flushright}
+
+\frontchapter{Acknowledgements}
+% Replace this paragraph, including any acknowledgement required by your funder.
+Thank the people who contributed to the work and explain how they helped.
+Include the funding acknowledgements that apply to your research.
+
+\clearpage
+\pdfbookmark[0]{\contentsname}{contents}
+\tableofcontents
+
+\frontchapter{Summary}
+% The English summary in the thesis may contain at most 500 words.
+Two crossed polarisers block light.
+Placing a third polariser between them can restore transmission.
+We calculate how the transmitted intensity varies as the middle polariser turns.
+The intensity reaches its maximum when the middle axis bisects the angle between the outer axes.
+At this angle, one quarter of the light emerging from the first polariser passes through the other two.
+
+% Remove a list if the thesis has no entries of that kind.
+\listoftables
+\listoffigures

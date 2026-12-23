@@ -1,0 +1,36 @@
+\chapter{Crossed polarisers}
+\label{ch:crossed}
+
+Two ideal polarisers have perpendicular transmission axes.
+No light passes through the pair.
+If we insert a third polariser between them, some light can reach the detector.
+How much light can we recover by turning the middle polariser?
+
+\section{A single projection}
+
+Let $I_0$ be the intensity just after the first polariser.
+The electric field now points along its transmission axis.
+A second polariser at an angle $\theta$ to that axis transmits the component of the field parallel to its own axis.
+The field amplitude therefore acquires a factor of $\cos\theta$.
+Intensity is proportional to the squared amplitude, so we obtain Malus's law~\cite{ling2016}
+\begin{align}
+  I(\theta) &= I_0 \cos^2\theta .
+  \label{eq:malus}
+\end{align}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Transmission through a pair of ideal polarisers.}
+  \label{tab:pair}
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Angle $\theta$ & $0^\circ$ & $45^\circ$ & $90^\circ$ \\
+    \midrule
+    Fraction $I(\theta)/I_0$ & $1$ & $1/2$ & $0$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The last column of Table~\ref{tab:pair} gives zero transmission.
+The $45^\circ$ column suggests a way to reach the perpendicular axis in two steps.
+Each step transmits half the incident intensity.
